@@ -1,0 +1,15 @@
+# Secrets / variables d'environnement locales
+ex5/.env
+.env
+
+# Fichiers temporaires / caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archives de sauvegarde locales
+*.tgz
+
+# Fichiers système
+.DS_Store
+Thumbs.db
